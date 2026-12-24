@@ -5,7 +5,7 @@
 </p>
 
 [![styled with prettier](https://img.shields.io/badge/styled_with-prettier-ff69b4.svg)](https://github.com/prettier/prettier)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/alphasp/pxview/pulls)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/IR2816/ir-Px/pulls)
 
 ir Px is an unofficial Pixiv client for Android and iOS, based on PxView R by [alphasp](https://github.com/alphasp/pxview) and built with React Native.
 
@@ -32,11 +32,13 @@ Pixiv is a trademark of Pixiv Inc. ir Px is an unofficial third-party client and
   - Search for your favourite works with keyword.
   - Search for popular titles or characters.
   - Search illustrations/novels by tags, titles or id.
+  - Quick sort bar (`Newest`, `Oldest`, `Popularity`) directly below the search bar.
   - Search for users.
   - View the latest trends on pixiv with "Featured Tags".
+- Refreshed modern UI with Light & Dark mode support
 - One tap button to save multiple images
-- Mute and highlight tags (New in version 1.6)
-- Tag Encyclopedia (New in version 1.6)
+- Mute and highlight tags
+- Tag Encyclopedia
 - Support localization (English, Japanese, Chinese)
 - Ad free
 
@@ -47,7 +49,7 @@ Pixiv is a trademark of Pixiv Inc. ir Px is an unofficial third-party client and
 
 ## Getting Started
 
-1. `$ git clone https://github.com/alphasp/pxview`
+1. `$ git clone https://github.com/IR2816/ir-Px.git`
 2. `$ npm install`
 3. `$ npm run pod-install`
 4. Set up Firebase account on [Firebase](https://console.firebase.google.com/).
@@ -85,12 +87,17 @@ $ npm test
 
 ## Contribute
 
-1. Fork [pxview](https://github.com/alphasp/pxview)
+1. Fork [ir-Px](https://github.com/IR2816/ir-Px)
 2. Follow steps in Getting Started to install dependencies and setup.
 3. Make your code changes
 4. `npm run lint` to lint and prettify codes, make sure all eslint warning and errors are fixed.
 5. `npm test` to run test, make sure all tests are passed.
 6. Commit and push your codes, then create a pull request.
+
+## Credits
+
+- **Original project:** [PxView R](https://github.com/alphasp/pxview) by [alphasp](https://github.com/alphasp) (MIT License)
+- **API client:** [pixiv-api-client](https://github.com/alphasp/pixiv-api-client) by [alphasp](https://github.com/alphasp)
 
 ## Donations
 
