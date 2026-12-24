@@ -20,6 +20,7 @@ import AuthNavigator from "../../navigations/AuthNavigator";
 import Loader from "../../components/Loader";
 import ModalRoot from "../../containers/ModalRoot";
 import PXSnackbar from "../../components/PXSnackbar";
+import ErrorBoundary from "../../components/ErrorBoundary";
 import { THEME_TYPES, SCREENS } from "../../common/constants";
 import { globalStyleVariables } from "../../styles";
 import usePrevious from "../../common/hooks/usePrevious";
@@ -195,32 +196,34 @@ const App = () => {
   }
   return (
     <PaperProvider theme={theme}>
-      {(!rehydrated || !navigationIsReady) && <Loader />}
-      {rehydrated && navigationIsReady && (
-        <NavigationContainer
-          ref={navigationRef}
-          initialState={initialState}
-          theme={theme}
-          onStateChange={handleOnNavigationStateChange}
-        >
-          <View style={styles.container}>
-            <StatusBar
-              barStyle={
-                Platform.OS === "ios" && !isDark
-                  ? "dark-content"
-                  : "light-content"
-              }
-              backgroundColor={theme.colors.headerBackground}
-              // translucent
-              animated
-            />
-            {renderComponent}
-            <FlashMessage />
-            <ModalRoot />
-            <PXSnackbar />
-          </View>
-        </NavigationContainer>
-      )}
+      <ErrorBoundary>
+        {(!rehydrated || !navigationIsReady) && <Loader />}
+        {rehydrated && navigationIsReady && (
+          <NavigationContainer
+            ref={navigationRef}
+            initialState={initialState}
+            theme={theme}
+            onStateChange={handleOnNavigationStateChange}
+          >
+            <View style={styles.container}>
+              <StatusBar
+                barStyle={
+                  Platform.OS === "ios" && !isDark
+                    ? "dark-content"
+                    : "light-content"
+                }
+                backgroundColor={theme.colors.headerBackground}
+                // translucent
+                animated
+              />
+              {renderComponent}
+              <FlashMessage />
+              <ModalRoot />
+              <PXSnackbar />
+            </View>
+          </NavigationContainer>
+        )}
+      </ErrorBoundary>
     </PaperProvider>
   );
 };

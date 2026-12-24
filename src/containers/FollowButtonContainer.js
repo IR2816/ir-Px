@@ -1,11 +1,11 @@
-import React, { Component } from 'react';
-import PropTypes from 'prop-types';
-import { connect } from 'react-redux';
-import FollowButton from '../components/FollowButton';
-import * as followUserActionCreators from '../common/actions/followUser';
-import * as modalActionCreators from '../common/actions/modal';
-import { FOLLOWING_TYPES, MODAL_TYPES } from '../common/constants';
-import { makeGetUserItem } from '../common/selectors';
+import React, { Component } from "react";
+import PropTypes from "prop-types";
+import { connect } from "react-redux";
+import FollowButton from "../components/FollowButton";
+import * as followUserActionCreators from "../common/actions/followUser";
+import * as modalActionCreators from "../common/actions/modal";
+import { FOLLOWING_TYPES, MODAL_TYPES } from "../common/constants";
+import { makeGetUserItem } from "../common/selectors";
 
 class FollowButtonContainer extends Component {
   static propTypes = {
@@ -44,6 +44,9 @@ class FollowButtonContainer extends Component {
 
   render() {
     const { user, ...restProps } = this.props;
+    if (!user) {
+      return null;
+    }
     return (
       <FollowButton
         isFollow={user.is_followed}
@@ -65,5 +68,5 @@ export default connect(
       };
     };
   },
-  { ...followUserActionCreators, ...modalActionCreators },
+  { ...followUserActionCreators, ...modalActionCreators }
 )(FollowButtonContainer);

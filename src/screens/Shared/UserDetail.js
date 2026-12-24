@@ -428,12 +428,17 @@ class UserDetail extends Component {
 
   renderProfile = (detail) => {
     const { i18n, theme } = this.props;
+    if (!detail || !detail.user || !detail.profile) {
+      return null;
+    }
+    const avatarUri =
+      detail.user.profile_image_urls && detail.user.profile_image_urls.medium;
     return (
       <View>
         <View style={styles.coverOuterContainer}>
           <View style={styles.coverInnerContainer}>
             <PXImage
-              uri={detail.user.profile_image_urls.medium}
+              uri={avatarUri}
               style={{
                 resizeMode: "cover",
                 width: globalStyleVariables.WINDOW_WIDTH,
@@ -451,10 +456,7 @@ class UserDetail extends Component {
                 { backgroundColor: theme.colors.background },
               ]}
             >
-              <PXThumbnail
-                uri={detail.user.profile_image_urls.medium}
-                size={avatarSize}
-              />
+              <PXThumbnail uri={avatarUri} size={avatarSize} />
             </View>
           </View>
         </View>
@@ -756,7 +758,10 @@ class UserDetail extends Component {
             </PXTouchable>
           </ScrollView>
         )}
-        {item && userDetailItem ? (
+        {item &&
+        userDetailItem &&
+        userDetailItem.user &&
+        userDetailItem.profile ? (
           <ScrollView
             onScroll={this.handleOnScroll}
             scrollEventThrottle={16}
