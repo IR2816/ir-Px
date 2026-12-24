@@ -467,7 +467,7 @@ class UserDetail extends Component {
               <PremiumBadge containerStyle={styles.premiumBadge} />
             )}
           </View>
-          {(detail.profile.webpage || detail.profile.twitter_account) && (
+          {detail.profile.webpage || detail.profile.twitter_account ? (
             <View style={styles.linksRow}>
               {detail.profile.webpage ? (
                 <View style={styles.linkItem}>
@@ -511,7 +511,7 @@ class UserDetail extends Component {
                 </View>
               ) : null}
             </View>
-          )}
+          ) : null}
           <View style={styles.statsRow}>
             <PXTouchable onPress={this.handleOnPressViewUserFollowing}>
               <View
