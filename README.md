@@ -1,6 +1,8 @@
 # ir Px
 
-![logo](./src/images/logo.png)
+<p align="center">
+  <img src="./src/images/logo.png" alt="ir Px logo" width="128" />
+</p>
 
 [![styled with prettier](https://img.shields.io/badge/styled_with-prettier-ff69b4.svg)](https://github.com/prettier/prettier)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/alphasp/pxview/pulls)
