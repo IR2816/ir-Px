@@ -1,0 +1,22 @@
+diff --git a/node_modules/react-native-share/android/src/main/java/cl/json/RNShareModule.java b/node_modules/react-native-share/android/src/main/java/cl/json/RNShareModule.java
+--- a/node_modules/react-native-share/android/src/main/java/cl/json/RNShareModule.java
++++ b/node_modules/react-native-share/android/src/main/java/cl/json/RNShareModule.java
+@@ -7 +7 @@
+-import android.support.annotation.Nullable;
++import androidx.annotation.Nullable;
+diff --git a/node_modules/react-native-share/android/src/main/java/cl/json/RNShareFileProvider.java b/node_modules/react-native-share/android/src/main/java/cl/json/RNShareFileProvider.java
+--- a/node_modules/react-native-share/android/src/main/java/cl/json/RNShareFileProvider.java
++++ b/node_modules/react-native-share/android/src/main/java/cl/json/RNShareFileProvider.java
+@@ -3 +3 @@
+-import android.support.v4.content.FileProvider;
++import androidx.core.content.FileProvider;
+diff --git a/node_modules/react-native-share/android/src/main/java/cl/json/RNSharePathUtil.java b/node_modules/react-native-share/android/src/main/java/cl/json/RNSharePathUtil.java
+--- a/node_modules/react-native-share/android/src/main/java/cl/json/RNSharePathUtil.java
++++ b/node_modules/react-native-share/android/src/main/java/cl/json/RNSharePathUtil.java
+@@ -12,3 +12,3 @@
+-import android.support.annotation.NonNull;
+-import android.support.v4.content.CursorLoader;
+-import android.support.v4.content.FileProvider;
++import androidx.annotation.NonNull;
++import androidx.loader.content.CursorLoader;
++import androidx.core.content.FileProvider;

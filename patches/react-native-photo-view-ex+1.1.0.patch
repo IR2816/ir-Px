@@ -1,0 +1,732 @@
+diff --git a/node_modules/react-native-photo-view-ex/android/build/generated/source/buildConfig/debug/io/amarcruz/photoview/BuildConfig.java b/node_modules/react-native-photo-view-ex/android/build/generated/source/buildConfig/debug/io/amarcruz/photoview/BuildConfig.java
+index d6293e7..e9492dc 100644
+--- a/node_modules/react-native-photo-view-ex/android/build/generated/source/buildConfig/debug/io/amarcruz/photoview/BuildConfig.java
++++ b/node_modules/react-native-photo-view-ex/android/build/generated/source/buildConfig/debug/io/amarcruz/photoview/BuildConfig.java
+@@ -5,9 +5,14 @@ package io.amarcruz.photoview;
+ 
+ public final class BuildConfig {
+   public static final boolean DEBUG = Boolean.parseBoolean("true");
++  public static final String LIBRARY_PACKAGE_NAME = "io.amarcruz.photoview";
++  /**
++   * @deprecated APPLICATION_ID is misleading in libraries. For the library package name use LIBRARY_PACKAGE_NAME
++   */
++  @Deprecated
+   public static final String APPLICATION_ID = "io.amarcruz.photoview";
+   public static final String BUILD_TYPE = "debug";
+   public static final String FLAVOR = "";
+   public static final int VERSION_CODE = 2;
+-  public static final String VERSION_NAME = "1.0.4";
++  public static final String VERSION_NAME = "1.1.0";
+ }
+diff --git a/node_modules/react-native-photo-view-ex/android/build/intermediates/aapt_friendly_merged_manifests/debug/aapt/AndroidManifest.xml b/node_modules/react-native-photo-view-ex/android/build/intermediates/aapt_friendly_merged_manifests/debug/aapt/AndroidManifest.xml
+new file mode 100644
+index 0000000..35e7263
+--- /dev/null
++++ b/node_modules/react-native-photo-view-ex/android/build/intermediates/aapt_friendly_merged_manifests/debug/aapt/AndroidManifest.xml
+@@ -0,0 +1,11 @@
++<?xml version="1.0" encoding="utf-8"?>
++<manifest xmlns:android="http://schemas.android.com/apk/res/android"
++    package="io.amarcruz.photoview"
++    android:versionCode="2"
++    android:versionName="1.1.0" >
++
++    <uses-sdk
++        android:minSdkVersion="21"
++        android:targetSdkVersion="29" />
++
++</manifest>
+\ No newline at end of file
+diff --git a/node_modules/react-native-photo-view-ex/android/build/intermediates/aapt_friendly_merged_manifests/debug/aapt/output.json b/node_modules/react-native-photo-view-ex/android/build/intermediates/aapt_friendly_merged_manifests/debug/aapt/output.json
+new file mode 100644
+index 0000000..597b34d
+--- /dev/null
++++ b/node_modules/react-native-photo-view-ex/android/build/intermediates/aapt_friendly_merged_manifests/debug/aapt/output.json
+@@ -0,0 +1 @@
++[{"outputType":{"type":"AAPT_FRIENDLY_MERGED_MANIFESTS"},"apkData":{"type":"MAIN","splits":[],"versionCode":2,"versionName":"1.1.0","enabled":true,"outputFile":"react-native-photo-view-ex-debug.aar","fullName":"debug","baseName":"debug"},"path":"AndroidManifest.xml","properties":{"packageId":"io.amarcruz.photoview","split":""}}]
+\ No newline at end of file
+diff --git a/node_modules/react-native-photo-view-ex/android/build/intermediates/annotation_processor_list/debug/annotationProcessors.json b/node_modules/react-native-photo-view-ex/android/build/intermediates/annotation_processor_list/debug/annotationProcessors.json
+new file mode 100644
+index 0000000..9e26dfe
+--- /dev/null
++++ b/node_modules/react-native-photo-view-ex/android/build/intermediates/annotation_processor_list/debug/annotationProcessors.json
+@@ -0,0 +1 @@
++{}
+\ No newline at end of file
+diff --git a/node_modules/react-native-photo-view-ex/android/build/intermediates/compile_library_classes/debug/classes.jar b/node_modules/react-native-photo-view-ex/android/build/intermediates/compile_library_classes/debug/classes.jar
+new file mode 100644
+index 0000000..448731b
+Binary files /dev/null and b/node_modules/react-native-photo-view-ex/android/build/intermediates/compile_library_classes/debug/classes.jar differ
+diff --git a/node_modules/react-native-photo-view-ex/android/build/intermediates/compile_only_not_namespaced_r_class_jar/debug/R.jar b/node_modules/react-native-photo-view-ex/android/build/intermediates/compile_only_not_namespaced_r_class_jar/debug/R.jar
+new file mode 100644
+index 0000000..3d3e88c
+Binary files /dev/null and b/node_modules/react-native-photo-view-ex/android/build/intermediates/compile_only_not_namespaced_r_class_jar/debug/R.jar differ
+diff --git a/node_modules/react-native-photo-view-ex/android/build/intermediates/incremental/packageDebugResources/compile-file-map.properties b/node_modules/react-native-photo-view-ex/android/build/intermediates/incremental/packageDebugResources/compile-file-map.properties
+new file mode 100644
+index 0000000..84f7a01
+--- /dev/null
++++ b/node_modules/react-native-photo-view-ex/android/build/intermediates/incremental/packageDebugResources/compile-file-map.properties
+@@ -0,0 +1 @@
++#Mon Dec 14 19:39:14 WIB 2026
+diff --git a/node_modules/react-native-photo-view-ex/android/build/intermediates/incremental/packageDebugResources/merger.xml b/node_modules/react-native-photo-view-ex/android/build/intermediates/incremental/packageDebugResources/merger.xml
+new file mode 100644
+index 0000000..d895cd9
+--- /dev/null
++++ b/node_modules/react-native-photo-view-ex/android/build/intermediates/incremental/packageDebugResources/merger.xml
+@@ -0,0 +1,2 @@
++<?xml version="1.0" encoding="utf-8"?>
++<merger version="3"><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\res"/><source path="E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\build\generated\res\rs\debug"/><source path="E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\build\generated\res\resValues\debug"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main" generated-set="main$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\res"/><source path="E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\build\generated\res\rs\debug"/><source path="E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\build\generated\res\resValues\debug"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\debug\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug" generated-set="debug$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\debug\res"/></dataSet><mergedItems/></merger>
+\ No newline at end of file
+diff --git a/node_modules/react-native-photo-view-ex/android/build/intermediates/javac/debug/classes/io/amarcruz/photoview/BuildConfig.class b/node_modules/react-native-photo-view-ex/android/build/intermediates/javac/debug/classes/io/amarcruz/photoview/BuildConfig.class
+new file mode 100644
+index 0000000..4f798be
+Binary files /dev/null and b/node_modules/react-native-photo-view-ex/android/build/intermediates/javac/debug/classes/io/amarcruz/photoview/BuildConfig.class differ
+diff --git a/node_modules/react-native-photo-view-ex/android/build/intermediates/javac/debug/classes/io/amarcruz/photoview/ImageEvent$ImageEventType.class b/node_modules/react-native-photo-view-ex/android/build/intermediates/javac/debug/classes/io/amarcruz/photoview/ImageEvent$ImageEventType.class
+new file mode 100644
+index 0000000..5fa1831
+Binary files /dev/null and b/node_modules/react-native-photo-view-ex/android/build/intermediates/javac/debug/classes/io/amarcruz/photoview/ImageEvent$ImageEventType.class differ
+diff --git a/node_modules/react-native-photo-view-ex/android/build/intermediates/javac/debug/classes/io/amarcruz/photoview/ImageEvent.class b/node_modules/react-native-photo-view-ex/android/build/intermediates/javac/debug/classes/io/amarcruz/photoview/ImageEvent.class
+new file mode 100644
+index 0000000..658bdb5
+Binary files /dev/null and b/node_modules/react-native-photo-view-ex/android/build/intermediates/javac/debug/classes/io/amarcruz/photoview/ImageEvent.class differ
+diff --git a/node_modules/react-native-photo-view-ex/android/build/intermediates/javac/debug/classes/io/amarcruz/photoview/PhotoView$1.class b/node_modules/react-native-photo-view-ex/android/build/intermediates/javac/debug/classes/io/amarcruz/photoview/PhotoView$1.class
+new file mode 100644
+index 0000000..cb2a57a
+Binary files /dev/null and b/node_modules/react-native-photo-view-ex/android/build/intermediates/javac/debug/classes/io/amarcruz/photoview/PhotoView$1.class differ
+diff --git a/node_modules/react-native-photo-view-ex/android/build/intermediates/javac/debug/classes/io/amarcruz/photoview/PhotoView$2.class b/node_modules/react-native-photo-view-ex/android/build/intermediates/javac/debug/classes/io/amarcruz/photoview/PhotoView$2.class
+new file mode 100644
+index 0000000..d1f074e
+Binary files /dev/null and b/node_modules/react-native-photo-view-ex/android/build/intermediates/javac/debug/classes/io/amarcruz/photoview/PhotoView$2.class differ
+diff --git a/node_modules/react-native-photo-view-ex/android/build/intermediates/javac/debug/classes/io/amarcruz/photoview/PhotoView.class b/node_modules/react-native-photo-view-ex/android/build/intermediates/javac/debug/classes/io/amarcruz/photoview/PhotoView.class
+new file mode 100644
+index 0000000..544f78b
+Binary files /dev/null and b/node_modules/react-native-photo-view-ex/android/build/intermediates/javac/debug/classes/io/amarcruz/photoview/PhotoView.class differ
+diff --git a/node_modules/react-native-photo-view-ex/android/build/intermediates/javac/debug/classes/io/amarcruz/photoview/PhotoViewManager.class b/node_modules/react-native-photo-view-ex/android/build/intermediates/javac/debug/classes/io/amarcruz/photoview/PhotoViewManager.class
+new file mode 100644
+index 0000000..9058fa9
+Binary files /dev/null and b/node_modules/react-native-photo-view-ex/android/build/intermediates/javac/debug/classes/io/amarcruz/photoview/PhotoViewManager.class differ
+diff --git a/node_modules/react-native-photo-view-ex/android/build/intermediates/javac/debug/classes/io/amarcruz/photoview/PhotoViewPackage.class b/node_modules/react-native-photo-view-ex/android/build/intermediates/javac/debug/classes/io/amarcruz/photoview/PhotoViewPackage.class
+new file mode 100644
+index 0000000..e99b469
+Binary files /dev/null and b/node_modules/react-native-photo-view-ex/android/build/intermediates/javac/debug/classes/io/amarcruz/photoview/PhotoViewPackage.class differ
+diff --git a/node_modules/react-native-photo-view-ex/android/build/intermediates/javac/debug/classes/io/amarcruz/photoview/ResourceDrawableIdHelper.class b/node_modules/react-native-photo-view-ex/android/build/intermediates/javac/debug/classes/io/amarcruz/photoview/ResourceDrawableIdHelper.class
+new file mode 100644
+index 0000000..31d3cc1
+Binary files /dev/null and b/node_modules/react-native-photo-view-ex/android/build/intermediates/javac/debug/classes/io/amarcruz/photoview/ResourceDrawableIdHelper.class differ
+diff --git a/node_modules/react-native-photo-view-ex/android/build/intermediates/library_manifest/debug/AndroidManifest.xml b/node_modules/react-native-photo-view-ex/android/build/intermediates/library_manifest/debug/AndroidManifest.xml
+index d62ba34..35e7263 100644
+--- a/node_modules/react-native-photo-view-ex/android/build/intermediates/library_manifest/debug/AndroidManifest.xml
++++ b/node_modules/react-native-photo-view-ex/android/build/intermediates/library_manifest/debug/AndroidManifest.xml
+@@ -2,10 +2,10 @@
+ <manifest xmlns:android="http://schemas.android.com/apk/res/android"
+     package="io.amarcruz.photoview"
+     android:versionCode="2"
+-    android:versionName="1.0.4" >
++    android:versionName="1.1.0" >
+ 
+     <uses-sdk
+-        android:minSdkVersion="16"
+-        android:targetSdkVersion="28" />
++        android:minSdkVersion="21"
++        android:targetSdkVersion="29" />
+ 
+ </manifest>
+\ No newline at end of file
+diff --git a/node_modules/react-native-photo-view-ex/android/build/intermediates/local_only_symbol_list/debug/parseDebugLibraryResources/R-def.txt b/node_modules/react-native-photo-view-ex/android/build/intermediates/local_only_symbol_list/debug/parseDebugLibraryResources/R-def.txt
+new file mode 100644
+index 0000000..78ac5b8
+--- /dev/null
++++ b/node_modules/react-native-photo-view-ex/android/build/intermediates/local_only_symbol_list/debug/parseDebugLibraryResources/R-def.txt
+@@ -0,0 +1,2 @@
++R_DEF: Internal format may change without notice
++local
+diff --git a/node_modules/react-native-photo-view-ex/android/build/intermediates/manifest_merge_blame_file/debug/manifest-merger-blame-debug-report.txt b/node_modules/react-native-photo-view-ex/android/build/intermediates/manifest_merge_blame_file/debug/manifest-merger-blame-debug-report.txt
+new file mode 100644
+index 0000000..1b62a54
+--- /dev/null
++++ b/node_modules/react-native-photo-view-ex/android/build/intermediates/manifest_merge_blame_file/debug/manifest-merger-blame-debug-report.txt
+@@ -0,0 +1,13 @@
++1<?xml version="1.0" encoding="utf-8"?>
++2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
++3    package="io.amarcruz.photoview"
++4    android:versionCode="2"
++5    android:versionName="1.1.0" >
++6
++7    <uses-sdk
++8        android:minSdkVersion="21"
++8-->E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\AndroidManifest.xml
++9        android:targetSdkVersion="29" />
++9-->E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\AndroidManifest.xml
++10
++11</manifest>
+diff --git a/node_modules/react-native-photo-view-ex/android/build/intermediates/merged_manifests/debug/output.json b/node_modules/react-native-photo-view-ex/android/build/intermediates/merged_manifests/debug/output.json
+index b1bf724..1a462fa 100644
+--- a/node_modules/react-native-photo-view-ex/android/build/intermediates/merged_manifests/debug/output.json
++++ b/node_modules/react-native-photo-view-ex/android/build/intermediates/merged_manifests/debug/output.json
+@@ -1 +1 @@
+-[{"outputType":{"type":"MERGED_MANIFESTS"},"apkInfo":{"type":"MAIN","splits":[],"versionCode":2,"versionName":"1.0.4","enabled":true,"outputFile":"android-debug.aar","fullName":"debug","baseName":"debug"},"path":"../../library_manifest/debug/AndroidManifest.xml","properties":{"packageId":"io.amarcruz.photoview","split":""}}]
+\ No newline at end of file
++[{"outputType":{"type":"MERGED_MANIFESTS"},"apkData":{"type":"MAIN","splits":[],"versionCode":2,"versionName":"1.1.0","enabled":true,"outputFile":"react-native-photo-view-ex-debug.aar","fullName":"debug","baseName":"debug"},"path":"..\\..\\library_manifest\\debug\\AndroidManifest.xml","properties":{"packageId":"io.amarcruz.photoview","split":""}}]
+\ No newline at end of file
+diff --git a/node_modules/react-native-photo-view-ex/android/build/intermediates/res/symbol-table-with-package/debug/package-aware-r.txt b/node_modules/react-native-photo-view-ex/android/build/intermediates/res/symbol-table-with-package/debug/package-aware-r.txt
+new file mode 100644
+index 0000000..9c14877
+--- /dev/null
++++ b/node_modules/react-native-photo-view-ex/android/build/intermediates/res/symbol-table-with-package/debug/package-aware-r.txt
+@@ -0,0 +1,194 @@
++io.amarcruz.photoview
++attr actualImageResource
++attr actualImageScaleType
++attr actualImageUri
++attr alpha
++attr backgroundImage
++attr fadeDuration
++attr failureImage
++attr failureImageScaleType
++attr font
++attr fontProviderAuthority
++attr fontProviderCerts
++attr fontProviderFetchStrategy
++attr fontProviderFetchTimeout
++attr fontProviderPackage
++attr fontProviderQuery
++attr fontProviderSystemFontFamily
++attr fontStyle
++attr fontVariationSettings
++attr fontWeight
++attr nestedScrollViewStyle
++attr overlayImage
++attr placeholderImage
++attr placeholderImageScaleType
++attr pressedStateOverlayImage
++attr progressBarAutoRotateInterval
++attr progressBarImage
++attr progressBarImageScaleType
++attr queryPatterns
++attr retryImage
++attr retryImageScaleType
++attr roundAsCircle
++attr roundBottomEnd
++attr roundBottomLeft
++attr roundBottomRight
++attr roundBottomStart
++attr roundTopEnd
++attr roundTopLeft
++attr roundTopRight
++attr roundTopStart
++attr roundWithOverlayColor
++attr roundedCornerRadius
++attr roundingBorderColor
++attr roundingBorderPadding
++attr roundingBorderWidth
++attr shortcutMatchRequired
++attr ttcIndex
++attr viewAspectRatio
++color androidx_core_ripple_material_light
++color androidx_core_secondary_text_default_material_light
++color notification_action_color_filter
++color notification_icon_bg_color
++color ripple_material_light
++color secondary_text_default_material_light
++dimen compat_button_inset_horizontal_material
++dimen compat_button_inset_vertical_material
++dimen compat_button_padding_horizontal_material
++dimen compat_button_padding_vertical_material
++dimen compat_control_corner_material
++dimen compat_notification_large_icon_max_height
++dimen compat_notification_large_icon_max_width
++dimen notification_action_icon_size
++dimen notification_action_text_size
++dimen notification_big_circle_margin
++dimen notification_content_margin_start
++dimen notification_large_icon_height
++dimen notification_large_icon_width
++dimen notification_main_column_padding_top
++dimen notification_media_narrow_margin
++dimen notification_right_icon_size
++dimen notification_right_side_padding_top
++dimen notification_small_icon_background_padding
++dimen notification_small_icon_size_as_large
++dimen notification_subtext_size
++dimen notification_top_pad
++dimen notification_top_pad_large_text
++drawable notification_action_background
++drawable notification_bg
++drawable notification_bg_low
++drawable notification_bg_low_normal
++drawable notification_bg_low_pressed
++drawable notification_bg_normal
++drawable notification_bg_normal_pressed
++drawable notification_icon_background
++drawable notification_template_icon_bg
++drawable notification_template_icon_low_bg
++drawable notification_tile_bg
++drawable notify_panel_notification_icon_bg
++id accessibility_action_clickable_span
++id accessibility_custom_action_0
++id accessibility_custom_action_1
++id accessibility_custom_action_10
++id accessibility_custom_action_11
++id accessibility_custom_action_12
++id accessibility_custom_action_13
++id accessibility_custom_action_14
++id accessibility_custom_action_15
++id accessibility_custom_action_16
++id accessibility_custom_action_17
++id accessibility_custom_action_18
++id accessibility_custom_action_19
++id accessibility_custom_action_2
++id accessibility_custom_action_20
++id accessibility_custom_action_21
++id accessibility_custom_action_22
++id accessibility_custom_action_23
++id accessibility_custom_action_24
++id accessibility_custom_action_25
++id accessibility_custom_action_26
++id accessibility_custom_action_27
++id accessibility_custom_action_28
++id accessibility_custom_action_29
++id accessibility_custom_action_3
++id accessibility_custom_action_30
++id accessibility_custom_action_31
++id accessibility_custom_action_4
++id accessibility_custom_action_5
++id accessibility_custom_action_6
++id accessibility_custom_action_7
++id accessibility_custom_action_8
++id accessibility_custom_action_9
++id action_container
++id action_divider
++id action_image
++id action_text
++id actions
++id async
++id blocking
++id center
++id centerCrop
++id centerInside
++id chronometer
++id dialog_button
++id fitBottomStart
++id fitCenter
++id fitEnd
++id fitStart
++id fitXY
++id focusCrop
++id forever
++id icon
++id icon_group
++id info
++id italic
++id line1
++id line3
++id none
++id normal
++id notification_background
++id notification_main_column
++id notification_main_column_container
++id right_icon
++id right_side
++id tag_accessibility_actions
++id tag_accessibility_clickable_spans
++id tag_accessibility_heading
++id tag_accessibility_pane_title
++id tag_on_apply_window_listener
++id tag_on_receive_content_listener
++id tag_on_receive_content_mime_types
++id tag_screen_reader_focusable
++id tag_state_description
++id tag_transition_group
++id tag_unhandled_key_event_manager
++id tag_unhandled_key_listeners
++id tag_window_insets_animation_callback
++id text
++id text2
++id time
++id title
++integer status_bar_notification_info_maxnum
++layout custom_dialog
++layout notification_action
++layout notification_action_tombstone
++layout notification_template_custom_big
++layout notification_template_icon_group
++layout notification_template_part_chronometer
++layout notification_template_part_time
++string status_bar_notification_info_overflow
++style TextAppearance_Compat_Notification
++style TextAppearance_Compat_Notification_Info
++style TextAppearance_Compat_Notification_Line2
++style TextAppearance_Compat_Notification_Time
++style TextAppearance_Compat_Notification_Title
++style Widget_Compat_NotificationActionContainer
++style Widget_Compat_NotificationActionText
++styleable Capability queryPatterns shortcutMatchRequired
++styleable ColorStateListItem alpha android_alpha android_color
++styleable FontFamily fontProviderAuthority fontProviderCerts fontProviderFetchStrategy fontProviderFetchTimeout fontProviderPackage fontProviderQuery fontProviderSystemFontFamily
++styleable FontFamilyFont android_font android_fontStyle android_fontVariationSettings android_fontWeight android_ttcIndex font fontStyle fontVariationSettings fontWeight ttcIndex
++styleable GenericDraweeHierarchy actualImageScaleType backgroundImage fadeDuration failureImage failureImageScaleType overlayImage placeholderImage placeholderImageScaleType pressedStateOverlayImage progressBarAutoRotateInterval progressBarImage progressBarImageScaleType retryImage retryImageScaleType roundAsCircle roundBottomEnd roundBottomLeft roundBottomRight roundBottomStart roundTopEnd roundTopLeft roundTopRight roundTopStart roundWithOverlayColor roundedCornerRadius roundingBorderColor roundingBorderPadding roundingBorderWidth viewAspectRatio
++styleable GradientColor android_centerColor android_centerX android_centerY android_endColor android_endX android_endY android_gradientRadius android_startColor android_startX android_startY android_tileMode android_type
++styleable GradientColorItem android_color android_offset
++styleable SimpleDraweeView actualImageResource actualImageScaleType actualImageUri backgroundImage fadeDuration failureImage failureImageScaleType overlayImage placeholderImage placeholderImageScaleType pressedStateOverlayImage progressBarAutoRotateInterval progressBarImage progressBarImageScaleType retryImage retryImageScaleType roundAsCircle roundBottomEnd roundBottomLeft roundBottomRight roundBottomStart roundTopEnd roundTopLeft roundTopRight roundTopStart roundWithOverlayColor roundedCornerRadius roundingBorderColor roundingBorderPadding roundingBorderWidth viewAspectRatio
+diff --git a/node_modules/react-native-photo-view-ex/android/build/intermediates/symbols/debug/R.txt b/node_modules/react-native-photo-view-ex/android/build/intermediates/symbols/debug/R.txt
+new file mode 100644
+index 0000000..6283a15
+--- /dev/null
++++ b/node_modules/react-native-photo-view-ex/android/build/intermediates/symbols/debug/R.txt
+@@ -0,0 +1,289 @@
++int attr actualImageResource 0x7f040001
++int attr actualImageScaleType 0x7f040002
++int attr actualImageUri 0x7f040003
++int attr alpha 0x7f040004
++int attr backgroundImage 0x7f040005
++int attr fadeDuration 0x7f040006
++int attr failureImage 0x7f040007
++int attr failureImageScaleType 0x7f040008
++int attr font 0x7f040009
++int attr fontProviderAuthority 0x7f04000a
++int attr fontProviderCerts 0x7f04000b
++int attr fontProviderFetchStrategy 0x7f04000c
++int attr fontProviderFetchTimeout 0x7f04000d
++int attr fontProviderPackage 0x7f04000e
++int attr fontProviderQuery 0x7f04000f
++int attr fontProviderSystemFontFamily 0x7f040010
++int attr fontStyle 0x7f040011
++int attr fontVariationSettings 0x7f040012
++int attr fontWeight 0x7f040013
++int attr nestedScrollViewStyle 0x7f040014
++int attr overlayImage 0x7f040015
++int attr placeholderImage 0x7f040016
++int attr placeholderImageScaleType 0x7f040017
++int attr pressedStateOverlayImage 0x7f040018
++int attr progressBarAutoRotateInterval 0x7f040019
++int attr progressBarImage 0x7f04001a
++int attr progressBarImageScaleType 0x7f04001b
++int attr queryPatterns 0x7f04001c
++int attr retryImage 0x7f04001d
++int attr retryImageScaleType 0x7f04001e
++int attr roundAsCircle 0x7f04001f
++int attr roundBottomEnd 0x7f040020
++int attr roundBottomLeft 0x7f040021
++int attr roundBottomRight 0x7f040022
++int attr roundBottomStart 0x7f040023
++int attr roundTopEnd 0x7f040024
++int attr roundTopLeft 0x7f040025
++int attr roundTopRight 0x7f040026
++int attr roundTopStart 0x7f040027
++int attr roundWithOverlayColor 0x7f040028
++int attr roundedCornerRadius 0x7f040029
++int attr roundingBorderColor 0x7f04002a
++int attr roundingBorderPadding 0x7f04002b
++int attr roundingBorderWidth 0x7f04002c
++int attr shortcutMatchRequired 0x7f04002d
++int attr ttcIndex 0x7f04002e
++int attr viewAspectRatio 0x7f04002f
++int color androidx_core_ripple_material_light 0x7f060001
++int color androidx_core_secondary_text_default_material_light 0x7f060002
++int color notification_action_color_filter 0x7f060003
++int color notification_icon_bg_color 0x7f060004
++int color ripple_material_light 0x7f060005
++int color secondary_text_default_material_light 0x7f060006
++int dimen compat_button_inset_horizontal_material 0x7f070001
++int dimen compat_button_inset_vertical_material 0x7f070002
++int dimen compat_button_padding_horizontal_material 0x7f070003
++int dimen compat_button_padding_vertical_material 0x7f070004
++int dimen compat_control_corner_material 0x7f070005
++int dimen compat_notification_large_icon_max_height 0x7f070006
++int dimen compat_notification_large_icon_max_width 0x7f070007
++int dimen notification_action_icon_size 0x7f070008
++int dimen notification_action_text_size 0x7f070009
++int dimen notification_big_circle_margin 0x7f07000a
++int dimen notification_content_margin_start 0x7f07000b
++int dimen notification_large_icon_height 0x7f07000c
++int dimen notification_large_icon_width 0x7f07000d
++int dimen notification_main_column_padding_top 0x7f07000e
++int dimen notification_media_narrow_margin 0x7f07000f
++int dimen notification_right_icon_size 0x7f070010
++int dimen notification_right_side_padding_top 0x7f070011
++int dimen notification_small_icon_background_padding 0x7f070012
++int dimen notification_small_icon_size_as_large 0x7f070013
++int dimen notification_subtext_size 0x7f070014
++int dimen notification_top_pad 0x7f070015
++int dimen notification_top_pad_large_text 0x7f070016
++int drawable notification_action_background 0x7f080001
++int drawable notification_bg 0x7f080002
++int drawable notification_bg_low 0x7f080003
++int drawable notification_bg_low_normal 0x7f080004
++int drawable notification_bg_low_pressed 0x7f080005
++int drawable notification_bg_normal 0x7f080006
++int drawable notification_bg_normal_pressed 0x7f080007
++int drawable notification_icon_background 0x7f080008
++int drawable notification_template_icon_bg 0x7f080009
++int drawable notification_template_icon_low_bg 0x7f08000a
++int drawable notification_tile_bg 0x7f08000b
++int drawable notify_panel_notification_icon_bg 0x7f08000c
++int id accessibility_action_clickable_span 0x7f0b0001
++int id accessibility_custom_action_0 0x7f0b0002
++int id accessibility_custom_action_1 0x7f0b0003
++int id accessibility_custom_action_10 0x7f0b0004
++int id accessibility_custom_action_11 0x7f0b0005
++int id accessibility_custom_action_12 0x7f0b0006
++int id accessibility_custom_action_13 0x7f0b0007
++int id accessibility_custom_action_14 0x7f0b0008
++int id accessibility_custom_action_15 0x7f0b0009
++int id accessibility_custom_action_16 0x7f0b000a
++int id accessibility_custom_action_17 0x7f0b000b
++int id accessibility_custom_action_18 0x7f0b000c
++int id accessibility_custom_action_19 0x7f0b000d
++int id accessibility_custom_action_2 0x7f0b000e
++int id accessibility_custom_action_20 0x7f0b000f
++int id accessibility_custom_action_21 0x7f0b0010
++int id accessibility_custom_action_22 0x7f0b0011
++int id accessibility_custom_action_23 0x7f0b0012
++int id accessibility_custom_action_24 0x7f0b0013
++int id accessibility_custom_action_25 0x7f0b0014
++int id accessibility_custom_action_26 0x7f0b0015
++int id accessibility_custom_action_27 0x7f0b0016
++int id accessibility_custom_action_28 0x7f0b0017
++int id accessibility_custom_action_29 0x7f0b0018
++int id accessibility_custom_action_3 0x7f0b0019
++int id accessibility_custom_action_30 0x7f0b001a
++int id accessibility_custom_action_31 0x7f0b001b
++int id accessibility_custom_action_4 0x7f0b001c
++int id accessibility_custom_action_5 0x7f0b001d
++int id accessibility_custom_action_6 0x7f0b001e
++int id accessibility_custom_action_7 0x7f0b001f
++int id accessibility_custom_action_8 0x7f0b0020
++int id accessibility_custom_action_9 0x7f0b0021
++int id action_container 0x7f0b0022
++int id action_divider 0x7f0b0023
++int id action_image 0x7f0b0024
++int id action_text 0x7f0b0025
++int id actions 0x7f0b0026
++int id async 0x7f0b0027
++int id blocking 0x7f0b0028
++int id center 0x7f0b0029
++int id centerCrop 0x7f0b002a
++int id centerInside 0x7f0b002b
++int id chronometer 0x7f0b002c
++int id dialog_button 0x7f0b002d
++int id fitBottomStart 0x7f0b002e
++int id fitCenter 0x7f0b002f
++int id fitEnd 0x7f0b0030
++int id fitStart 0x7f0b0031
++int id fitXY 0x7f0b0032
++int id focusCrop 0x7f0b0033
++int id forever 0x7f0b0034
++int id icon 0x7f0b0035
++int id icon_group 0x7f0b0036
++int id info 0x7f0b0037
++int id italic 0x7f0b0038
++int id line1 0x7f0b0039
++int id line3 0x7f0b003a
++int id none 0x7f0b003b
++int id normal 0x7f0b003c
++int id notification_background 0x7f0b003d
++int id notification_main_column 0x7f0b003e
++int id notification_main_column_container 0x7f0b003f
++int id right_icon 0x7f0b0040
++int id right_side 0x7f0b0041
++int id tag_accessibility_actions 0x7f0b0042
++int id tag_accessibility_clickable_spans 0x7f0b0043
++int id tag_accessibility_heading 0x7f0b0044
++int id tag_accessibility_pane_title 0x7f0b0045
++int id tag_on_apply_window_listener 0x7f0b0046
++int id tag_on_receive_content_listener 0x7f0b0047
++int id tag_on_receive_content_mime_types 0x7f0b0048
++int id tag_screen_reader_focusable 0x7f0b0049
++int id tag_state_description 0x7f0b004a
++int id tag_transition_group 0x7f0b004b
++int id tag_unhandled_key_event_manager 0x7f0b004c
++int id tag_unhandled_key_listeners 0x7f0b004d
++int id tag_window_insets_animation_callback 0x7f0b004e
++int id text 0x7f0b004f
++int id text2 0x7f0b0050
++int id time 0x7f0b0051
++int id title 0x7f0b0052
++int integer status_bar_notification_info_maxnum 0x7f0c0001
++int layout custom_dialog 0x7f0e0001
++int layout notification_action 0x7f0e0002
++int layout notification_action_tombstone 0x7f0e0003
++int layout notification_template_custom_big 0x7f0e0004
++int layout notification_template_icon_group 0x7f0e0005
++int layout notification_template_part_chronometer 0x7f0e0006
++int layout notification_template_part_time 0x7f0e0007
++int string status_bar_notification_info_overflow 0x7f140001
++int style TextAppearance_Compat_Notification 0x7f150001
++int style TextAppearance_Compat_Notification_Info 0x7f150002
++int style TextAppearance_Compat_Notification_Line2 0x7f150003
++int style TextAppearance_Compat_Notification_Time 0x7f150004
++int style TextAppearance_Compat_Notification_Title 0x7f150005
++int style Widget_Compat_NotificationActionContainer 0x7f150006
++int style Widget_Compat_NotificationActionText 0x7f150007
++int[] styleable Capability { 0x7f04001c, 0x7f04002d }
++int styleable Capability_queryPatterns 0
++int styleable Capability_shortcutMatchRequired 1
++int[] styleable ColorStateListItem { 0x7f040004, 0x101031f, 0x10101a5 }
++int styleable ColorStateListItem_alpha 0
++int styleable ColorStateListItem_android_alpha 1
++int styleable ColorStateListItem_android_color 2
++int[] styleable FontFamily { 0x7f04000a, 0x7f04000b, 0x7f04000c, 0x7f04000d, 0x7f04000e, 0x7f04000f, 0x7f040010 }
++int styleable FontFamily_fontProviderAuthority 0
++int styleable FontFamily_fontProviderCerts 1
++int styleable FontFamily_fontProviderFetchStrategy 2
++int styleable FontFamily_fontProviderFetchTimeout 3
++int styleable FontFamily_fontProviderPackage 4
++int styleable FontFamily_fontProviderQuery 5
++int styleable FontFamily_fontProviderSystemFontFamily 6
++int[] styleable FontFamilyFont { 0x1010532, 0x101053f, 0x1010570, 0x1010533, 0x101056f, 0x7f040009, 0x7f040011, 0x7f040012, 0x7f040013, 0x7f04002e }
++int styleable FontFamilyFont_android_font 0
++int styleable FontFamilyFont_android_fontStyle 1
++int styleable FontFamilyFont_android_fontVariationSettings 2
++int styleable FontFamilyFont_android_fontWeight 3
++int styleable FontFamilyFont_android_ttcIndex 4
++int styleable FontFamilyFont_font 5
++int styleable FontFamilyFont_fontStyle 6
++int styleable FontFamilyFont_fontVariationSettings 7
++int styleable FontFamilyFont_fontWeight 8
++int styleable FontFamilyFont_ttcIndex 9
++int[] styleable GenericDraweeHierarchy { 0x7f040002, 0x7f040005, 0x7f040006, 0x7f040007, 0x7f040008, 0x7f040015, 0x7f040016, 0x7f040017, 0x7f040018, 0x7f040019, 0x7f04001a, 0x7f04001b, 0x7f04001d, 0x7f04001e, 0x7f04001f, 0x7f040020, 0x7f040021, 0x7f040022, 0x7f040023, 0x7f040024, 0x7f040025, 0x7f040026, 0x7f040027, 0x7f040028, 0x7f040029, 0x7f04002a, 0x7f04002b, 0x7f04002c, 0x7f04002f }
++int styleable GenericDraweeHierarchy_actualImageScaleType 0
++int styleable GenericDraweeHierarchy_backgroundImage 1
++int styleable GenericDraweeHierarchy_fadeDuration 2
++int styleable GenericDraweeHierarchy_failureImage 3
++int styleable GenericDraweeHierarchy_failureImageScaleType 4
++int styleable GenericDraweeHierarchy_overlayImage 5
++int styleable GenericDraweeHierarchy_placeholderImage 6
++int styleable GenericDraweeHierarchy_placeholderImageScaleType 7
++int styleable GenericDraweeHierarchy_pressedStateOverlayImage 8
++int styleable GenericDraweeHierarchy_progressBarAutoRotateInterval 9
++int styleable GenericDraweeHierarchy_progressBarImage 10
++int styleable GenericDraweeHierarchy_progressBarImageScaleType 11
++int styleable GenericDraweeHierarchy_retryImage 12
++int styleable GenericDraweeHierarchy_retryImageScaleType 13
++int styleable GenericDraweeHierarchy_roundAsCircle 14
++int styleable GenericDraweeHierarchy_roundBottomEnd 15
++int styleable GenericDraweeHierarchy_roundBottomLeft 16
++int styleable GenericDraweeHierarchy_roundBottomRight 17
++int styleable GenericDraweeHierarchy_roundBottomStart 18
++int styleable GenericDraweeHierarchy_roundTopEnd 19
++int styleable GenericDraweeHierarchy_roundTopLeft 20
++int styleable GenericDraweeHierarchy_roundTopRight 21
++int styleable GenericDraweeHierarchy_roundTopStart 22
++int styleable GenericDraweeHierarchy_roundWithOverlayColor 23
++int styleable GenericDraweeHierarchy_roundedCornerRadius 24
++int styleable GenericDraweeHierarchy_roundingBorderColor 25
++int styleable GenericDraweeHierarchy_roundingBorderPadding 26
++int styleable GenericDraweeHierarchy_roundingBorderWidth 27
++int styleable GenericDraweeHierarchy_viewAspectRatio 28
++int[] styleable GradientColor { 0x101020b, 0x10101a2, 0x10101a3, 0x101019e, 0x1010512, 0x1010513, 0x10101a4, 0x101019d, 0x1010510, 0x1010511, 0x1010201, 0x10101a1 }
++int styleable GradientColor_android_centerColor 0
++int styleable GradientColor_android_centerX 1
++int styleable GradientColor_android_centerY 2
++int styleable GradientColor_android_endColor 3
++int styleable GradientColor_android_endX 4
++int styleable GradientColor_android_endY 5
++int styleable GradientColor_android_gradientRadius 6
++int styleable GradientColor_android_startColor 7
++int styleable GradientColor_android_startX 8
++int styleable GradientColor_android_startY 9
++int styleable GradientColor_android_tileMode 10
++int styleable GradientColor_android_type 11
++int[] styleable GradientColorItem { 0x10101a5, 0x1010514 }
++int styleable GradientColorItem_android_color 0
++int styleable GradientColorItem_android_offset 1
++int[] styleable SimpleDraweeView { 0x7f040001, 0x7f040002, 0x7f040003, 0x7f040005, 0x7f040006, 0x7f040007, 0x7f040008, 0x7f040015, 0x7f040016, 0x7f040017, 0x7f040018, 0x7f040019, 0x7f04001a, 0x7f04001b, 0x7f04001d, 0x7f04001e, 0x7f04001f, 0x7f040020, 0x7f040021, 0x7f040022, 0x7f040023, 0x7f040024, 0x7f040025, 0x7f040026, 0x7f040027, 0x7f040028, 0x7f040029, 0x7f04002a, 0x7f04002b, 0x7f04002c, 0x7f04002f }
++int styleable SimpleDraweeView_actualImageResource 0
++int styleable SimpleDraweeView_actualImageScaleType 1
++int styleable SimpleDraweeView_actualImageUri 2
++int styleable SimpleDraweeView_backgroundImage 3
++int styleable SimpleDraweeView_fadeDuration 4
++int styleable SimpleDraweeView_failureImage 5
++int styleable SimpleDraweeView_failureImageScaleType 6
++int styleable SimpleDraweeView_overlayImage 7
++int styleable SimpleDraweeView_placeholderImage 8
++int styleable SimpleDraweeView_placeholderImageScaleType 9
++int styleable SimpleDraweeView_pressedStateOverlayImage 10
++int styleable SimpleDraweeView_progressBarAutoRotateInterval 11
++int styleable SimpleDraweeView_progressBarImage 12
++int styleable SimpleDraweeView_progressBarImageScaleType 13
++int styleable SimpleDraweeView_retryImage 14
++int styleable SimpleDraweeView_retryImageScaleType 15
++int styleable SimpleDraweeView_roundAsCircle 16
++int styleable SimpleDraweeView_roundBottomEnd 17
++int styleable SimpleDraweeView_roundBottomLeft 18
++int styleable SimpleDraweeView_roundBottomRight 19
++int styleable SimpleDraweeView_roundBottomStart 20
++int styleable SimpleDraweeView_roundTopEnd 21
++int styleable SimpleDraweeView_roundTopLeft 22
++int styleable SimpleDraweeView_roundTopRight 23
++int styleable SimpleDraweeView_roundTopStart 24
++int styleable SimpleDraweeView_roundWithOverlayColor 25
++int styleable SimpleDraweeView_roundedCornerRadius 26
++int styleable SimpleDraweeView_roundingBorderColor 27
++int styleable SimpleDraweeView_roundingBorderPadding 28
++int styleable SimpleDraweeView_roundingBorderWidth 29
++int styleable SimpleDraweeView_viewAspectRatio 30
+diff --git a/node_modules/react-native-photo-view-ex/android/build/outputs/logs/manifest-merger-debug-report.txt b/node_modules/react-native-photo-view-ex/android/build/outputs/logs/manifest-merger-debug-report.txt
+new file mode 100644
+index 0000000..4f10cd7
+--- /dev/null
++++ b/node_modules/react-native-photo-view-ex/android/build/outputs/logs/manifest-merger-debug-report.txt
+@@ -0,0 +1,37 @@
++-- Merging decision tree log ---
++manifest
++ADDED from E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\AndroidManifest.xml:1:1-3:12
++INJECTED from E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\AndroidManifest.xml:1:1-3:12
++INJECTED from E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\AndroidManifest.xml:1:1-3:12
++INJECTED from E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\AndroidManifest.xml:1:1-3:12
++INJECTED from E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\AndroidManifest.xml:1:1-3:12
++INJECTED from E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\AndroidManifest.xml:1:1-3:12
++INJECTED from E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\AndroidManifest.xml:1:1-3:12
++	package
++		ADDED from E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\AndroidManifest.xml:2:5-36
++		INJECTED from E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\AndroidManifest.xml
++		INJECTED from E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\AndroidManifest.xml
++	android:versionName
++		INJECTED from E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\AndroidManifest.xml
++		ADDED from E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\AndroidManifest.xml:1:1-3:12
++		INJECTED from E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\AndroidManifest.xml
++	android:versionCode
++		INJECTED from E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\AndroidManifest.xml
++		ADDED from E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\AndroidManifest.xml:1:1-3:12
++		INJECTED from E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\AndroidManifest.xml
++	xmlns:android
++		ADDED from E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\AndroidManifest.xml:1:11-69
++uses-sdk
++INJECTED from E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\AndroidManifest.xml reason: use-sdk injection requested
++INJECTED from E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\AndroidManifest.xml
++INJECTED from E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\AndroidManifest.xml
++INJECTED from E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\AndroidManifest.xml
++INJECTED from E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\AndroidManifest.xml
++	android:targetSdkVersion
++		INJECTED from E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\AndroidManifest.xml
++		ADDED from E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\AndroidManifest.xml
++		INJECTED from E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\AndroidManifest.xml
++	android:minSdkVersion
++		INJECTED from E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\AndroidManifest.xml
++		ADDED from E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\AndroidManifest.xml
++		INJECTED from E:\Project\pxview-master\node_modules\react-native-photo-view-ex\android\src\main\AndroidManifest.xml
+diff --git a/node_modules/react-native-photo-view-ex/android/src/main/java/io/amarcruz/photoview/ImageEvent.java b/node_modules/react-native-photo-view-ex/android/src/main/java/io/amarcruz/photoview/ImageEvent.java
+index ddc10e3..644659c 100644
+--- a/node_modules/react-native-photo-view-ex/android/src/main/java/io/amarcruz/photoview/ImageEvent.java
++++ b/node_modules/react-native-photo-view-ex/android/src/main/java/io/amarcruz/photoview/ImageEvent.java
+@@ -1,6 +1,6 @@
+ package io.amarcruz.photoview;
+ 
+-import android.support.annotation.IntDef;
++import androidx.annotation.IntDef;
+ import com.facebook.react.bridge.WritableMap;
+ import com.facebook.react.uimanager.events.Event;
+ import com.facebook.react.uimanager.events.RCTEventEmitter;
+diff --git a/node_modules/react-native-photo-view-ex/android/src/main/java/io/amarcruz/photoview/PhotoView.java b/node_modules/react-native-photo-view-ex/android/src/main/java/io/amarcruz/photoview/PhotoView.java
+index d437e89..b2ac647 100644
+--- a/node_modules/react-native-photo-view-ex/android/src/main/java/io/amarcruz/photoview/PhotoView.java
++++ b/node_modules/react-native-photo-view-ex/android/src/main/java/io/amarcruz/photoview/PhotoView.java
+@@ -4,7 +4,7 @@ import android.content.Context;
+ import android.graphics.drawable.Animatable;
+ import android.graphics.drawable.Drawable;
+ import android.net.Uri;
+-import android.support.annotation.NonNull;
++import androidx.annotation.NonNull;
+ 
+ import com.facebook.drawee.backends.pipeline.PipelineDraweeControllerBuilder;
+ import com.facebook.drawee.controller.BaseControllerListener;
