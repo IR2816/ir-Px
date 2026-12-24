@@ -11,9 +11,11 @@ Pixiv is a trademark of Pixiv Inc. ir Px is an unofficial third-party client and
 
 ## Screenshots
 
-![android_recommended](./screenshots/android/1.png)
-![android_search](./screenshots/android/2.png)
-![android_detail](./screenshots/android/3.png)
+<p align="center">
+  <img src="./screenshots/android/1.png" alt="android_recommended" width="240" />
+  <img src="./screenshots/android/2.png" alt="android_search" width="240" />
+  <img src="./screenshots/android/3.png" alt="android_detail" width="240" />
+</p>
 
 ## Features
 
